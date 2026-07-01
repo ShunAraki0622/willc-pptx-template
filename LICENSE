@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Shun Araki / WILLC Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Brand Assets Notice / ブランド資産に関する注記
+
+The logo image files under `assets/logo/*.png` and `claude-skill/willc_logo_*.png`
+are trademarks of WILLC Inc. (ウィルク株式会社).
+
+`assets/logo/*.png` および `claude-skill/willc_logo_*.png` に含まれるロゴ画像は
+ウィルク株式会社の商標です。以下の利用は禁止されます:
+
+- 改変（色変更・変形・部分利用など）
+- 第三者ブランドへの流用
+- 営利目的での再配布
+
+ウィルクとの取引・パートナー関係における利用、
+および本テンプレートを使用してウィルク向け資料を作成する目的での利用は
+明示的に許諾されています。
